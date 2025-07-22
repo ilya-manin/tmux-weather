@@ -8,7 +8,7 @@ get_weather() {
   local format=$(get_tmux_option "@tmux-weather-format" 1)
   local units=$(get_tmux_option "@tmux-weather-units" "m")
 
-  if [ "$units" != "m" ] && [ "$units" != "u" ]; then
+  if [ "$units" != "m" ] && ["$units" != "M" ] && [ "$units" != "u" ]; then
     units="m"
   fi
 
